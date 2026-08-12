@@ -2,10 +2,6 @@
 
 A tiny plant-creature mascot animation — one seamless 8-second loop, rendered entirely in a single responsive SVG with React + Framer Motion. No image assets, no Lottie, no canvas.
 
-**[Live demo →](https://shobhankarthish.github.io/sproutling/)**
-
-![Sproutling](https://raw.githubusercontent.com/ShobhanKarthish/sproutling/main/preview.png)
-
 ## The loop
 
 | Time | Beat |
