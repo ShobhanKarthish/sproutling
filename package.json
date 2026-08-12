@@ -1,0 +1,19 @@
+{
+  "name": "sproutling",
+  "version": "1.0.0",
+  "description": "A tiny plant-creature mascot animation \u2014 one seamless 8s loop, built with React + Framer Motion in a single SVG",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "python3 -m http.server 8642"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "framer-motion": "^13.1.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
